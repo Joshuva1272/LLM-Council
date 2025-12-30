@@ -1,0 +1,6 @@
+cd "C:\Users\JOSHUVA\OneDrive\Desktop\Projects\LLM Council"
+
+.\.venv\Scripts\Activate.ps1
+(.venv)
+python -m pip install -r requirements.txt
+streamlit run app.py
